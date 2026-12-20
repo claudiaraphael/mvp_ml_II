@@ -1,0 +1,94 @@
+{
+  "versao_scikit_learn": "1.6.1",
+  "versao_python": "3.13.12",
+  "semente": 42,
+  "modelo": "SVM",
+  "hiperparametros": {
+    "C": 20,
+    "gamma": 0.01,
+    "escala": "log+padronizacao"
+  },
+  "alvo": "renovavel_alto",
+  "definicao_alvo": "1 se a participação de renováveis no consumo final de energia for >= 30%",
+  "classe_positiva": 1,
+  "criterio_classe": "predict() do pipeline; a probabilidade (predict_proba) do SVM não tem limiar fixo em 0,5",
+  "colunas_entrada": [
+    "acesso_eletricidade",
+    "acesso_cozinha_limpa",
+    "energia_per_capita",
+    "gdp_per_capita",
+    "gdp_growth",
+    "intensidade_energia",
+    "co2_kt",
+    "eletr_fossil",
+    "eletr_nuclear",
+    "densidade",
+    "area_km2"
+  ],
+  "numericas": {
+    "acesso_eletricidade": {
+      "min": 1.2522693,
+      "max": 100.0
+    },
+    "acesso_cozinha_limpa": {
+      "min": 0.1,
+      "max": 100.0
+    },
+    "energia_per_capita": {
+      "min": 0.0,
+      "max": 262585.7
+    },
+    "gdp_per_capita": {
+      "min": 113.5672513,
+      "max": 117098.4463
+    },
+    "gdp_growth": {
+      "min": -62.07591958,
+      "max": 123.1395552
+    },
+    "intensidade_energia": {
+      "min": 0.11,
+      "max": 32.57
+    },
+    "co2_kt": {
+      "min": 9.999999776,
+      "max": 10707219.73
+    },
+    "eletr_fossil": {
+      "min": 0.0,
+      "max": 5098.22
+    },
+    "eletr_nuclear": {
+      "min": 0.0,
+      "max": 809.41
+    },
+    "densidade": {
+      "min": 2.0,
+      "max": 8358.0
+    },
+    "area_km2": {
+      "min": 21.0,
+      "max": 9984670.0
+    }
+  },
+  "metricas_validacao_cruzada": {
+    "f1": 0.8461710512087552
+  },
+  "metricas_holdout": {
+    "precisao": 0.8558823529411764,
+    "recall": 0.9387096774193548,
+    "f1": 0.8953846153846153,
+    "pr_auc": 0.9020328437203645,
+    "roc_auc": 0.9385471036194062,
+    "acuracia": 0.901018922852984
+  },
+  "intervalo_f1_holdout_95": [
+    0.7771548417792191,
+    0.9748590242385989
+  ],
+  "anos_usados": [
+    2000,
+    2019
+  ],
+  "dataset": "Global Data on Sustainable Energy (indicadores por país e ano, dados reais agregados)."
+}

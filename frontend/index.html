@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Previsão da participação de energia renovável</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/script.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <h1>Esse país tem muita energia renovável?</h1>
+    <p>Informe indicadores de um país em um ano. O modelo estima se a energia renovável representa
+      30% ou mais do consumo final de energia.</p>
+  </header>
+
+  <p class="aviso" role="note">
+    <strong>Leia antes de usar.</strong> O modelo reconhece um perfil de país (desenvolvimento, consumo, emissões) com
+    dados reais de 2000 a 2019; ele não explica as causas. Os indicadores são opcionais, mas os que faltarem são
+    preenchidos pela mediana do treino, e a previsão fica menos confiável.
+  </p>
+
+  <main>
+    <form id="formulario" novalidate>
+      <fieldset>
+        <legend>Indicadores do país</legend>
+        <div id="grupo-numericas" class="grade"></div>
+      </fieldset>
+
+      <div class="acoes">
+        <button type="submit" id="botao-prever" disabled>Prever</button>
+        <button type="button" id="botao-exemplo" class="secundario" disabled>Preencher exemplo</button>
+      </div>
+    </form>
+
+    <p id="mensagem-geral" class="mensagem-erro" role="alert" hidden></p>
+
+    <section id="resultado" class="resultado" aria-live="polite" hidden>
+      <h2 id="resultado-rotulo"></h2>
+      <p id="resultado-pontuacao"></p>
+      <p id="resultado-ausentes"></p>
+      <p class="nota">
+        A pontuação não é uma chance de acerto: a classe é decidida pelo modelo, e a pontuação é uma estimativa
+        auxiliar. Esta previsão não explica por que o país tem mais ou menos renováveis.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Documentação da API: <a href="/openapi/swagger">/openapi/swagger</a></p>
+  </footer>
+</body>
+</html>
