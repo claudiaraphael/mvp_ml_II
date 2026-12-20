@@ -5,6 +5,6 @@
 - **URL da fonte original:** PREENCHER
 - **Autor/publicador:** PREENCHER
 - **Licença:** PREENCHER
-- **Data de acesso:** PREENCHER
+- **Data de acesso:** 20/12/2026
 - **Natureza:** dados reais agregados por país e ano; sem dados pessoais.
 - **Observação:** a origem dos indicadores (por exemplo, Banco Mundial ou Our World in Data) não foi confirmada. Não citar até conferir na página da fonte.
