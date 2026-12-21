@@ -1,12 +1,14 @@
 # MVP PUC (2): Classificação da participação de energia renovável por país
 
+**Autora:** Claudia Rodrigues
+
 Projeto da disciplina Engenharia de Sistemas de Software Inteligentes (PUC, pós-graduação). Um modelo de classificação prevê, a partir de indicadores de um país em um ano, se a energia renovável representa **30% ou mais** do consumo final de energia. O modelo é servido por uma API Flask (com Swagger) e usado por um front-end em HTML, CSS e JavaScript puro.
 
 ## Dataset
 
 - **Global Data on Sustainable Energy** (indicadores de energia por país e ano, 2000 a 2020; 3.649 linhas e 21 colunas).
 - **Cópia usada neste projeto (CSV no repositório):** [data/sustainable_energy.csv](https://github.com/claudiaraphael/mvp_ml_II/blob/master/data/sustainable_energy.csv) (lido por URL raw no notebook).
-- **Fonte original (autor, URL e licença):** `PREENCHER_LINK_DO_DATASET` (ainda não informada nem confirmada; ver `data/FONTE.md`).
+- **Fonte original (autor, URL e licença):** https://www.kaggle.com/datasets/anshtanwar/global-data-on-sustainable-energy.
 - **Data de acesso:** 20/12/2026.
 - São dados reais agregados por país, sem dados pessoais.
 
